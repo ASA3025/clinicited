@@ -1,4 +1,4 @@
-# Forgewell Digital website
+# Forgewell website
 
 Marketing site for [forgewell.uk](https://forgewell.uk): AI visibility and website fixes for UK private clinics.
 
