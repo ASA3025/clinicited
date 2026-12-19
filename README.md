@@ -17,15 +17,15 @@ Plain HTML, CSS and a little JavaScript. No build step, no dependencies.
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. The form only sends for real once deployed on Netlify.
+Then open http://localhost:8000.
 
-## Deploy (Netlify, free plan)
+## Hosting (GitHub Pages, free)
 
-1. In Netlify, choose **Add new site → Import an existing project** and pick this repository. No build command; publish directory is the repo root (already set in `netlify.toml`).
-2. Submissions from the free check form appear under **Forms** in the Netlify dashboard. Turn on email notifications there so each request lands in your inbox.
-3. Under **Domain management**, add `forgewell.uk` and follow the DNS steps for your registrar.
+- Settings → Pages: deploy from branch `main`, folder `/ (root)`. The `CNAME` file sets the custom domain to forgewell.uk; tick **Enforce HTTPS**.
+- GoDaddy DNS for forgewell.uk: four `A @` records to 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153, and `CNAME www` to `asa3025.github.io`.
+- clinicited.com forwards to https://forgewell.uk using GoDaddy domain forwarding.
+- The free check form opens the visitor's email app addressed to arun@forgewell.uk (GitHub Pages can't store form entries).
 
-## Before launch
+## Redirect pages
 
-- Set up the `arun@forgewell.uk` mailbox (used in the footer, privacy notice and form error message).
-- Decide the referral reward wording in the Pricing section.
+The old forgewell.uk site lived in `ASA3025/Client-sites`. Each folder here named after a trade business (for example `badger-windows/`) is a one-line page that forwards old links to `https://asa3025.github.io/Client-sites/<folder>/`. `websites/` and `ai/` forward to the homepage.
