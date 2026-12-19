@@ -1,6 +1,6 @@
-# CliniCited website
+# Forgewell Digital website
 
-Marketing site for [clinicited.com](https://clinicited.com): AI visibility and website fixes for UK private clinics.
+Marketing site for [forgewell.uk](https://forgewell.uk): AI visibility and website fixes for UK private clinics.
 
 Plain HTML, CSS and a little JavaScript. No build step, no dependencies.
 
@@ -23,9 +23,9 @@ Then open http://localhost:8000. The form only sends for real once deployed on N
 
 1. In Netlify, choose **Add new site → Import an existing project** and pick this repository. No build command; publish directory is the repo root (already set in `netlify.toml`).
 2. Submissions from the free check form appear under **Forms** in the Netlify dashboard. Turn on email notifications there so each request lands in your inbox.
-3. Under **Domain management**, add `clinicited.com` and follow the DNS steps for your registrar.
+3. Under **Domain management**, add `forgewell.uk` and follow the DNS steps for your registrar.
 
 ## Before launch
 
-- Set up the `hello@clinicited.com` mailbox (used in the footer, privacy notice and form error message).
+- Set up the `arun@forgewell.uk` mailbox (used in the footer, privacy notice and form error message).
 - Decide the referral reward wording in the Pricing section.

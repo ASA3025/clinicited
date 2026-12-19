@@ -3,26 +3,130 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CliniCited | Get your clinic recommended by ChatGPT and Gemini</title>
-  <meta name="description" content="CliniCited helps UK private clinics get recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that cost you enquiries. Request a free AI visibility check.">
-  <link rel="canonical" href="https://clinicited.com/">
+  <title>Forgewell Digital | Get your clinic recommended by ChatGPT and Gemini</title>
+  <meta name="description" content="Forgewell Digital helps UK private clinics get recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that cost you enquiries. Request a free AI visibility check.">
+  <link rel="canonical" href="https://forgewell.uk/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="CliniCited | Get your clinic recommended by AI">
+  <meta property="og:title" content="Forgewell Digital | Get your clinic recommended by AI">
   <meta property="og:description" content="Patients now ask ChatGPT which clinic to choose. We make sure it names yours. Free AI visibility check for UK private clinics.">
-  <meta property="og:url" content="https://clinicited.com/">
+  <meta property="og:url" content="https://forgewell.uk/">
   <meta name="theme-color" content="#0f2a3d">
   <link rel="stylesheet" href="/assets/styles.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "CliniCited",
-    "url": "https://clinicited.com/",
-    "description": "AI visibility and website improvement for UK private clinics.",
-    "areaServed": "GB",
-    "priceRange": "£1,000 per month"
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://forgewell.uk/#org",
+      "name": "Forgewell Digital",
+      "url": "https://forgewell.uk/",
+      "logo": "https://forgewell.uk/assets/favicon.svg",
+      "email": "arun@forgewell.uk",
+      "description": "Forgewell Digital is a UK service that gets private clinics recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that cost clinics enquiries.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      "knowsAbout": [
+        "Generative engine optimisation",
+        "AI search optimisation",
+        "Answer engine optimisation",
+        "Healthcare marketing",
+        "Private clinic websites"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://forgewell.uk/#service",
+      "name": "Forgewell Digital",
+      "url": "https://forgewell.uk/",
+      "parentOrganization": {
+        "@id": "https://forgewell.uk/#org"
+      },
+      "description": "AI search optimisation (GEO) and website improvement for UK cosmetic, hair transplant, dental implant and fertility clinics.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      "priceRange": "£1,000 per month",
+      "makesOffer": {
+        "@type": "Offer",
+        "price": "1000",
+        "priceCurrency": "GBP",
+        "description": "£1,000 per month, rolling. First month free for founding clinics.",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AI search optimisation for UK private clinics",
+          "url": "https://forgewell.uk/ai-search-optimisation-for-clinics"
+        }
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://forgewell.uk/#website",
+      "name": "Forgewell Digital",
+      "url": "https://forgewell.uk/",
+      "publisher": {
+        "@id": "https://forgewell.uk/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you guarantee ChatGPT will recommend my clinic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and you should be wary of anyone who says they can. AI tools decide their own answers. What we can do is fix the things that stop them recommending you, track the answers every month, and show you honestly what has changed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long before we see results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Website fixes help straight away. AI answers usually take longer to shift, often several weeks, because the tools need to pick up the changes. Your monthly report shows progress from the first month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI tools do you cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT, Google Gemini and Google's AI Overviews, plus Perplexity and Microsoft Copilot where patients in your area use them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need to rebuild our website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost never. We work with your existing site, or alongside your web developer. If a rebuild is the right call, we'll tell you why before anything happens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after the free month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We'll show you what we did and what changed. If you'd like to carry on, it's £1,000 a month, rolling. If not, there's nothing to pay and you keep every improvement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this compliant with healthcare advertising rules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Everything we write follows the ASA/CAP Code and the guidance that applies to your profession. We never post fake reviews or make claims about results."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -30,15 +134,16 @@
 
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="/" aria-label="CliniCited home">
+      <a class="brand" href="/" aria-label="Forgewell Digital home">
         <img src="/assets/favicon.svg" alt="" width="32" height="32">
-        <span>Clini<em>Cited</em></span>
+        <span>Forgewell <em>Digital</em></span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
         <span class="sr-only">Menu</span><span aria-hidden="true">☰</span>
       </button>
       <nav id="nav-links" class="nav-links" aria-label="Main">
         <a href="#how">How it works</a>
+        <a href="/ai-search-optimisation-for-clinics">AI visibility for clinics</a>
         <a href="#what-we-do">What we do</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
@@ -54,7 +159,7 @@
         <div class="hero-copy">
           <p class="eyebrow">For UK private clinics</p>
           <h1>Your patients now ask ChatGPT which clinic to choose. <span class="accent">Make sure it names you.</span></h1>
-          <p class="lede">CliniCited gets cosmetic, hair transplant, dental implant and fertility clinics recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that quietly cost you enquiries.</p>
+          <p class="lede">Forgewell Digital gets cosmetic, hair transplant, dental implant and fertility clinics recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that quietly cost you enquiries.</p>
           <ul class="ticks">
             <li>See exactly what AI tells patients about your clinic and your competitors</li>
             <li>Get a plain-English list of what's holding your website back</li>
@@ -111,10 +216,10 @@
     <section class="niches" aria-label="Clinics we work with">
       <div class="wrap niche-row">
         <span>Built for</span>
-        <strong>Cosmetic &amp; aesthetics</strong>
-        <strong>Hair transplant</strong>
-        <strong>Dental implants</strong>
-        <strong>Fertility</strong>
+        <strong><a href="/ai-visibility/aesthetic-clinics">Cosmetic &amp; aesthetics</a></strong>
+        <strong><a href="/ai-visibility/hair-transplant-clinics">Hair transplant</a></strong>
+        <strong><a href="/ai-visibility/dental-implant-clinics">Dental implants</a></strong>
+        <strong><a href="/ai-visibility/fertility-clinics">Fertility</a></strong>
       </div>
     </section>
 
@@ -221,7 +326,7 @@
         <div class="pricing">
           <div class="price-card featured">
             <span class="badge">Founding clinics: 3 places</span>
-            <h3>CliniCited monthly</h3>
+            <h3>Forgewell Digital monthly</h3>
             <p class="price"><span class="amount">£1,000</span><span class="per">/ month</span></p>
             <p class="price-sub"><strong>Your first month is free.</strong> No card needed to start.</p>
             <ul class="list">
@@ -287,13 +392,15 @@
   <footer class="site-footer">
     <div class="wrap foot">
       <div>
-        <a class="brand brand-light" href="/"><span>Clini<em>Cited</em></span></a>
+        <a class="brand brand-light" href="/"><span>Forgewell <em>Digital</em></span></a>
         <p>AI visibility and better websites for UK private clinics.</p>
       </div>
       <div class="foot-links">
-        <a href="mailto:hello@clinicited.com">hello@clinicited.com</a>
+        <a href="mailto:arun@forgewell.uk">arun@forgewell.uk</a>
+        <a href="/ai-search-optimisation-for-clinics">AI visibility for clinics</a>
+        <a href="/how-we-test">How we test</a>
         <a href="/privacy.html">Privacy notice</a>
-        <span>&copy; <span id="year">2026</span> CliniCited</span>
+        <span>&copy; <span id="year">2026</span> Forgewell Digital</span>
       </div>
     </div>
   </footer>

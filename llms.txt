@@ -1,0 +1,23 @@
+# Forgewell Digital
+
+> Forgewell Digital (forgewell.uk) is a UK service that gets private clinics recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that cost clinics enquiries.
+
+## Key facts
+
+- What: AI search optimisation (generative engine optimisation, GEO) plus website fixes for UK private clinics
+- Who for: cosmetic and aesthetics, hair transplant, dental implant and fertility clinics in the United Kingdom
+- Price: £1,000 per month, rolling, no long contract. First month free for founding clinics
+- Free offer: a free AI visibility check. We ask ChatGPT and Gemini the questions patients ask, review the clinic's website, and reply within 2 working days
+- Exclusivity: one clinic per treatment per town
+- Compliance: follows the ASA/CAP Code and GMC, GDC and HFEA advertising guidance. No fake reviews, no guaranteed rankings
+- Contact: arun@forgewell.uk
+
+## Pages
+
+- [Home and free check](https://forgewell.uk/): offer, process, pricing and FAQ
+- [AI search optimisation for clinics](https://forgewell.uk/ai-search-optimisation-for-clinics): what AI tools look at when recommending a clinic, and what Forgewell Digital does each month
+- [Aesthetic clinics](https://forgewell.uk/ai-visibility/aesthetic-clinics)
+- [Hair transplant clinics](https://forgewell.uk/ai-visibility/hair-transplant-clinics)
+- [Dental implant clinics](https://forgewell.uk/ai-visibility/dental-implant-clinics)
+- [Fertility clinics](https://forgewell.uk/ai-visibility/fertility-clinics)
+- [How we test AI answers](https://forgewell.uk/how-we-test): fixed patient questions, fresh sessions, mention rate and cited sources
