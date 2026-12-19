@@ -14,15 +14,128 @@
   <meta name="theme-color" content="#0f2a3d">
   <link rel="stylesheet" href="/assets/styles.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "CliniCited",
-    "url": "https://clinicited.com/",
-    "description": "AI visibility and website improvement for UK private clinics.",
-    "areaServed": "GB",
-    "priceRange": "£1,000 per month"
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://clinicited.com/#org",
+      "name": "CliniCited",
+      "url": "https://clinicited.com/",
+      "logo": "https://clinicited.com/assets/favicon.svg",
+      "email": "hello@clinicited.com",
+      "description": "CliniCited is a UK service that gets private clinics recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that cost clinics enquiries.",
+      "disambiguatingDescription": "CliniCited (clinicited.com) is a done-for-you AI visibility and website service for UK private clinics. It is not Clinicite (clinicite.com), an unrelated AI visibility monitoring tool for consultants.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      "knowsAbout": [
+        "Generative engine optimisation",
+        "AI search optimisation",
+        "Answer engine optimisation",
+        "Healthcare marketing",
+        "Private clinic websites"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://clinicited.com/#service",
+      "name": "CliniCited",
+      "url": "https://clinicited.com/",
+      "parentOrganization": {
+        "@id": "https://clinicited.com/#org"
+      },
+      "description": "AI search optimisation (GEO) and website improvement for UK cosmetic, hair transplant, dental implant and fertility clinics.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      "priceRange": "£1,000 per month",
+      "makesOffer": {
+        "@type": "Offer",
+        "price": "1000",
+        "priceCurrency": "GBP",
+        "description": "£1,000 per month, rolling. First month free for founding clinics.",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AI search optimisation for UK private clinics",
+          "url": "https://clinicited.com/ai-search-optimisation-for-clinics"
+        }
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://clinicited.com/#website",
+      "name": "CliniCited",
+      "url": "https://clinicited.com/",
+      "publisher": {
+        "@id": "https://clinicited.com/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you guarantee ChatGPT will recommend my clinic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and you should be wary of anyone who says they can. AI tools decide their own answers. What we can do is fix the things that stop them recommending you, track the answers every month, and show you honestly what has changed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long before we see results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Website fixes help straight away. AI answers usually take longer to shift, often several weeks, because the tools need to pick up the changes. Your monthly report shows progress from the first month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI tools do you cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT, Google Gemini and Google's AI Overviews, plus Perplexity and Microsoft Copilot where patients in your area use them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need to rebuild our website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost never. We work with your existing site, or alongside your web developer. If a rebuild is the right call, we'll tell you why before anything happens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after the free month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We'll show you what we did and what changed. If you'd like to carry on, it's £1,000 a month, rolling. If not, there's nothing to pay and you keep every improvement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this compliant with healthcare advertising rules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Everything we write follows the ASA/CAP Code and the guidance that applies to your profession. We never post fake reviews or make claims about results."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is CliniCited the same as Clinicite?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. CliniCited (clinicited.com) is a done-for-you service that fixes clinic websites and builds AI visibility. Clinicite (clinicite.com) is a separate, unrelated company that sells an AI visibility monitoring tool for individual consultants."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -39,6 +152,7 @@
       </button>
       <nav id="nav-links" class="nav-links" aria-label="Main">
         <a href="#how">How it works</a>
+        <a href="/ai-search-optimisation-for-clinics">AI visibility for clinics</a>
         <a href="#what-we-do">What we do</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
@@ -111,10 +225,10 @@
     <section class="niches" aria-label="Clinics we work with">
       <div class="wrap niche-row">
         <span>Built for</span>
-        <strong>Cosmetic &amp; aesthetics</strong>
-        <strong>Hair transplant</strong>
-        <strong>Dental implants</strong>
-        <strong>Fertility</strong>
+        <strong><a href="/ai-visibility/aesthetic-clinics">Cosmetic &amp; aesthetics</a></strong>
+        <strong><a href="/ai-visibility/hair-transplant-clinics">Hair transplant</a></strong>
+        <strong><a href="/ai-visibility/dental-implant-clinics">Dental implants</a></strong>
+        <strong><a href="/ai-visibility/fertility-clinics">Fertility</a></strong>
       </div>
     </section>
 
@@ -271,6 +385,10 @@
           <summary>Is this compliant with healthcare advertising rules?</summary>
           <p>Yes. Everything we write follows the ASA/CAP Code and the guidance that applies to your profession. We never post fake reviews or make claims about results.</p>
         </details>
+        <details>
+          <summary>Is CliniCited the same as Clinicite?</summary>
+          <p>No. CliniCited (clinicited.com) is a done-for-you service that fixes clinic websites and builds AI visibility. Clinicite (clinicite.com) is a separate, unrelated company that sells an AI visibility monitoring tool for individual consultants.</p>
+        </details>
       </div>
     </section>
 
@@ -292,6 +410,8 @@
       </div>
       <div class="foot-links">
         <a href="mailto:hello@clinicited.com">hello@clinicited.com</a>
+        <a href="/ai-search-optimisation-for-clinics">AI visibility for clinics</a>
+        <a href="/how-we-test">How we test</a>
         <a href="/privacy.html">Privacy notice</a>
         <span>&copy; <span id="year">2026</span> CliniCited</span>
       </div>
