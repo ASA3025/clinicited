@@ -1,6 +1,6 @@
-# Forgewell Digital
+# Forgewell: AI visibility for UK clinics
 
-> Forgewell Digital (forgewell.uk) is a UK service that gets private clinics recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that cost clinics enquiries.
+> Forgewell (forgewell.uk) is a UK service that gets private clinics recommended by ChatGPT, Gemini and Google's AI answers, and fixes the website problems that cost clinics enquiries.
 
 ## Key facts
 
@@ -15,7 +15,7 @@
 ## Pages
 
 - [Home and free check](https://forgewell.uk/): offer, process, pricing and FAQ
-- [AI search optimisation for clinics](https://forgewell.uk/ai-search-optimisation-for-clinics): what AI tools look at when recommending a clinic, and what Forgewell Digital does each month
+- [AI search optimisation for clinics](https://forgewell.uk/ai-search-optimisation-for-clinics): what AI tools look at when recommending a clinic, and what Forgewell does each month
 - [Aesthetic clinics](https://forgewell.uk/ai-visibility/aesthetic-clinics)
 - [Hair transplant clinics](https://forgewell.uk/ai-visibility/hair-transplant-clinics)
 - [Dental implant clinics](https://forgewell.uk/ai-visibility/dental-implant-clinics)
