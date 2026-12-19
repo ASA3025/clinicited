@@ -171,9 +171,7 @@
         <div class="form-card" id="check">
           <h2>Get your free AI visibility check</h2>
           <p class="form-sub">We'll ask ChatGPT and Gemini what your patients ask, review your website, and send you the results.</p>
-          <form name="ai-check" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company-fax" id="check-form" novalidate>
-            <input type="hidden" name="form-name" value="ai-check">
-            <p class="hp"><label>Leave this empty <input name="company-fax" tabindex="-1" autocomplete="off"></label></p>
+          <form name="ai-check" id="check-form" novalidate>
 
             <label for="clinic">Clinic name</label>
             <input id="clinic" name="clinic" type="text" autocomplete="organization" required>
@@ -202,13 +200,13 @@
             <label for="email">Work email</label>
             <input id="email" name="email" type="email" autocomplete="email" required>
 
-            <button class="btn btn-block" type="submit">Send me my free check</button>
-            <p class="form-note">We reply within 2 working days. We only use your details to send your check. <a href="/privacy.html">Privacy notice</a>.</p>
+            <button class="btn btn-block" type="submit">Email my request</button>
+            <p class="form-note">This opens your email app with your details filled in, ready to send to arun@forgewell.uk. We reply within 2 working days. <a href="/privacy.html">Privacy notice</a>.</p>
             <p class="form-error" role="alert" hidden></p>
           </form>
           <div class="form-success" role="status" hidden>
-            <h3>Thank you. Your check is on its way.</h3>
-            <p>We'll run your clinic through ChatGPT and Gemini, review your website, and email your results within 2 working days.</p>
+            <h3>Your email app should now be open.</h3>
+            <p>Press send and we'll reply within 2 working days. If nothing opened, email <a href="mailto:arun@forgewell.uk">arun@forgewell.uk</a> with your clinic name, town and main treatment.</p>
           </div>
         </div>
       </div>

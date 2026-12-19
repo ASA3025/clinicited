@@ -18,7 +18,7 @@
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
-  // Free check form: validate, then submit to Netlify Forms without leaving the page.
+  // Free check form: validate, then open the visitor's email app with the details filled in.
   var form = document.getElementById('check-form');
   if (!form) return;
   var errorBox = form.querySelector('.form-error');
@@ -46,25 +46,20 @@
       return;
     }
 
-    button.disabled = true;
-    button.textContent = 'Sending…';
-
-    fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(new FormData(form)).toString()
-    })
-      .then(function (res) {
-        if (!res.ok) throw new Error('Status ' + res.status);
-        form.hidden = true;
-        success.hidden = false;
-        success.setAttribute('tabindex', '-1');
-        success.focus();
-      })
-      .catch(function () {
-        button.disabled = false;
-        button.textContent = 'Send me my free check';
-        showError('Sorry, that didn’t send. Please email arun@forgewell.uk with your clinic name and city.');
-      });
+    var v = function (id) { return form.querySelector('#' + id).value.trim(); };
+    var body = [
+      'Clinic name: ' + v('clinic'),
+      'Town or city: ' + v('city'),
+      'Main treatment: ' + v('treatment'),
+      'Website: ' + (v('website') || '-'),
+      'Email: ' + v('email')
+    ].join('\n');
+    window.location.href = 'mailto:arun@forgewell.uk' +
+      '?subject=' + encodeURIComponent('Free AI visibility check: ' + v('clinic')) +
+      '&body=' + encodeURIComponent(body);
+    form.hidden = true;
+    success.hidden = false;
+    success.setAttribute('tabindex', '-1');
+    success.focus();
   });
 })();
