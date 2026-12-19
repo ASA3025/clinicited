@@ -64,7 +64,7 @@
       .catch(function () {
         button.disabled = false;
         button.textContent = 'Send me my free check';
-        showError('Sorry, that didn’t send. Please email hello@clinicited.com with your clinic name and city.');
+        showError('Sorry, that didn’t send. Please email arun@forgewell.uk with your clinic name and city.');
       });
   });
 })();
